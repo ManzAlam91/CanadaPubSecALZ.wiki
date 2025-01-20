@@ -120,3 +120,6 @@ Bug listed above  
 -------------------------------------------------------------------------------------------------------------------------
 
 Summarize the procedure and its outcomes. Encourage the reader to provide feedback or seek assistance if needed.
+
+![localarch](https://github.com/user-attachments/assets/17691a19-620f-4000-8606-fd59ad690094)
+
